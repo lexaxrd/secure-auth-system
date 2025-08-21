@@ -25,7 +25,7 @@ This system uses a private key and a public key.
 
 - The server contains the private key. **Never share it.**
 - The client (your application) contains the public key.
-- Even if someone decompiles your app, they only see the public key and **cannot perform authentication without the private key**.
+- Even if someone crack your app, they only see the public key and **cannot perform authentication without the private key**.
 
 **Flow:**
 
